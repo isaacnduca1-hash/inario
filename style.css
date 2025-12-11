@@ -1,0 +1,114 @@
+body {
+    font-family: "Arial", sans-serif;
+    margin: 0;
+    background: #ffffff;
+    padding: 15px;
+}
+
+/* SPLASH */
+#splash {
+    text-align: center;
+    margin-top: 40%;
+    transition: opacity .6s;
+}
+
+.splash-title {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.splash-verse {
+    color: #666;
+    font-size: 14px;
+}
+
+/* ESCONDER/EXIBIR */
+.hidden {
+    display: none;
+}
+
+/* TÍTULO */
+.title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+/* CAIXA DE BUSCA */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+#search {
+    width: 90%;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/* LISTA */
+#hymn-list {
+    list-style: none;
+    padding: 0;
+}
+
+.hymn-item {
+    background: #f8f8f8;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.2s;
+    border-left: 5px solid #3b7fff;
+}
+
+.hymn-item:hover {
+    background: #ececec;
+}
+
+.hymn-number {
+    font-weight: bold;
+    color: #444;
+}
+
+.hymn-title {
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* LETRA DO HINO */
+.lyrics-box {
+    white-space: pre-wrap;
+    font-size: 18px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.font-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.font-buttons button {
+    padding: 10px 15px;
+    font-size: 18px;
+    border: none;
+    background: #3b7fff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.font-buttons button:hover {
+    background: #0046c7;
+}
